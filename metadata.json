@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal",
+  "description": "Portal privado con registro de usuarios, inicio y cierre de sesión, validación en el servidor y compatibilidad con Vercel y PostgreSQL de Neon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
